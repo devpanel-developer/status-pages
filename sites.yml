@@ -1,0 +1,44 @@
+# =============================================================================
+# Site registry for devpanel-developer/status-pages
+#
+# !! PUBLIC REPOSITORY !!
+# NEVER put secrets, credentials, tokens, query-string API keys, or
+# private/internal-only URLs in this file. Only list publicly reachable URLs.
+# Anything you don't want shown publicly belongs in a private location, not here.
+#
+# To add a site: copy a block under "sites:" and edit the fields.
+# To remove a site: delete its block (or set "enabled: false" to pause it).
+# "slug" must be unique, lowercase, and URL-safe (it becomes /sites/<slug>/).
+# "group" must be "internal" or "customer".
+# =============================================================================
+
+defaults:
+  timeout_seconds: 10
+  expected_status: 200
+  ssl_warn_days: 14
+  latency_warn_ms: 3000
+
+# Starter sites (both verified HTTP 200 on 2026-12-23). Edit or expand freely.
+sites:
+  - slug: devpanel
+    name: DevPanel
+    group: internal
+    url: https://www.devpanel.com
+    expected_status: 200
+    enabled: true
+
+  - slug: drupalforge
+    name: DrupalForge
+    group: internal
+    url: https://www.drupalforge.org
+    expected_status: 200
+    enabled: true
+
+  # --- Example customer entry (disabled template) ---
+  # - slug: example-customer
+  #   name: Example Customer Site
+  #   group: customer
+  #   url: https://www.example.com
+  #   expected_status: 200
+  #   expected_text: "Example"   # optional: page body must contain this text
+  #   enabled: false

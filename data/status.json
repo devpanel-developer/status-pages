@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-23T10:56:46Z",
+  "sites": [
+    {
+      "checked_at": "2026-12-23T10:56:46Z",
+      "degraded": false,
+      "error": null,
+      "group": "internal",
+      "history_days": 1,
+      "latency_ms": 2846,
+      "name": "DevPanel",
+      "ok": true,
+      "slug": "devpanel",
+      "ssl_days_left": 86,
+      "ssl_error": null,
+      "ssl_expires_at": "2027-03-19T19:01:17Z",
+      "ssl_warn": false,
+      "ssl_warn_days": 14,
+      "status_code": 200,
+      "uptime_24h": 100.0,
+      "uptime_overall": 100.0,
+      "url": "https://www.devpanel.com"
+    },
+    {
+      "checked_at": "2026-12-23T10:56:46Z",
+      "degraded": false,
+      "error": null,
+      "group": "internal",
+      "history_days": 1,
+      "latency_ms": 2387,
+      "name": "DrupalForge",
+      "ok": true,
+      "slug": "drupalforge",
+      "ssl_days_left": 63,
+      "ssl_error": null,
+      "ssl_expires_at": "2027-02-24T19:03:00Z",
+      "ssl_warn": false,
+      "ssl_warn_days": 14,
+      "status_code": 200,
+      "uptime_24h": 100.0,
+      "uptime_overall": 100.0,
+      "url": "https://www.drupalforge.org"
+    }
+  ],
+  "summary": {
+    "down": 0,
+    "total": 2,
+    "up": 2
+  }
+}
