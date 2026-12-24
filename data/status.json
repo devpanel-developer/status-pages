@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T22:17:48Z",
+  "generated_at": "2026-12-24T02:45:17Z",
   "sites": [
     {
-      "checked_at": "2026-12-23T22:17:48Z",
+      "checked_at": "2026-12-24T02:45:17Z",
       "degraded": false,
       "error": null,
       "group": "internal",
-      "history_days": 1,
-      "latency_ms": 926,
+      "history_days": 2,
+      "latency_ms": 480,
       "name": "DevPanel",
       "ok": true,
       "slug": "devpanel",
@@ -22,12 +22,12 @@
       "url": "https://www.devpanel.com"
     },
     {
-      "checked_at": "2026-12-23T22:17:48Z",
+      "checked_at": "2026-12-24T02:45:17Z",
       "degraded": false,
       "error": null,
       "group": "internal",
-      "history_days": 1,
-      "latency_ms": 1018,
+      "history_days": 2,
+      "latency_ms": 598,
       "name": "DrupalForge",
       "ok": true,
       "slug": "drupalforge",
